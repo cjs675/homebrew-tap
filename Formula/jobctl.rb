@@ -7,24 +7,24 @@ class Jobctl < Formula
   on_macos do
     on_arm do
       url "https://github.com/cjs675/jobctl/releases/download/v0.2.0/jobctl-v0.2.0-macos-arm64.tar.gz"
-      sha256 "795c3ee39c22bde2061f3f4a904ee4168f2d81c6a3a8ec09ca30761c192c39cb"
+      sha256 "33ef3eac4c9c8b5530b2c4ac6b655f6c54e109791ff898ee3bbf3ff48059c07b"
     end
 
     on_intel do
       url "https://github.com/cjs675/jobctl/releases/download/v0.2.0/jobctl-v0.2.0-macos-x86_64.tar.gz"
-      sha256 "601d69e7de2bb9d1ce4ba1da2f7eeef39af04978b4600baf71db37d955336e95"
+      sha256 "83d3620b26241570604a44bf19cd981cad4517993b79c73049a220ffc8e390c9"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/cjs675/jobctl/releases/download/v0.2.0/jobctl-v0.2.0-linux-arm64.tar.gz"
-      sha256 "6c02c26efe0a8b2b93792d0795a85d1c89d22caa4e51de0feed2733e2531b5ef"
+      sha256 "c3e84c0650648414bf7363d5e12e4851810413d870fdcfe062e8464aa290ba71"
     end
 
     on_intel do
       url "https://github.com/cjs675/jobctl/releases/download/v0.2.0/jobctl-v0.2.0-linux-x86_64.tar.gz"
-      sha256 "3838cfe23ec3a53d6bc0ecf00c5939351b5b549894f04817b6e52566ea242641"
+      sha256 "8dace566c1812b50c346ad000f8c2e111a6797c9efdcbe9ceeefd7bd8a7391ca"
     end
   end
 
