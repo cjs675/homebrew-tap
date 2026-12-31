@@ -34,14 +34,8 @@ class Jobctl < Formula
 
   test do
     assert_match version.to_s, shell_output("#{bin}/jobctl --version")
-    Dir.mktmpdir("jobctl", "/tmp") do |home|
-      ENV["JOBCTL_HOME"] = home
-      begin
-        assert_equal [], JSON.parse(shell_output("#{bin}/jobctl board --json"))
-        assert_equal "running", JSON.parse(shell_output("#{bin}/jobctl daemon status --json"))["status"]
-      ensure
-        system bin/"jobctl", "daemon", "stop"
-      end
-    end
+    ENV["JOBCTL_HOME"] = testpath/".jobctl"
+    system bin/"jobctl", "theme", "terminal"
+    assert_equal "Terminal", JSON.parse(shell_output("#{bin}/jobctl theme --json"))["theme"]
   end
 end

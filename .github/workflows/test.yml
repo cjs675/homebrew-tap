@@ -23,3 +23,9 @@ jobs:
         run: |
           brew install cjs675/tap/jobctl
           brew test cjs675/tap/jobctl
+      - name: Verify the installed daemon outside the formula test sandbox
+        run: |
+          export JOBCTL_HOME="$(mktemp -d /tmp/jobctl.XXXXXX)"
+          trap 'jobctl daemon stop' EXIT
+          jobctl board --json | grep -Fx '[]'
+          jobctl --no-start daemon status --json | grep '"status": "running"'
