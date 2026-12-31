@@ -1,30 +1,30 @@
 class Jobctl < Formula
   desc "Coordinate local coding agents and Git worktrees from the terminal"
   homepage "https://github.com/cjs675/jobctl"
-  version "0.4.0"
+  version "0.5.0"
   license "GPL-3.0-only"
 
   on_macos do
     on_arm do
-      url "https://github.com/cjs675/jobctl/releases/download/v0.4.0/jobctl-v0.4.0-macos-arm64.tar.gz"
-      sha256 "df03940c453a78ec80528b9c80ee59974f3a67324559252aae2422fd1e9d0814"
+      url "https://github.com/cjs675/jobctl/releases/download/v0.5.0/jobctl-v0.5.0-macos-arm64.tar.gz"
+      sha256 "53d0cb4763c2e6f884386a82d2d521af74ced82a88670e4db70628ccbebbdae6"
     end
 
     on_intel do
-      url "https://github.com/cjs675/jobctl/releases/download/v0.4.0/jobctl-v0.4.0-macos-x86_64.tar.gz"
-      sha256 "96f94d8b263e3c3a929a65f89da4d2df7dfdeff7f41821432032abf4e9893782"
+      url "https://github.com/cjs675/jobctl/releases/download/v0.5.0/jobctl-v0.5.0-macos-x86_64.tar.gz"
+      sha256 "82ba2564d8f2de1bfebd4eb4d44ebf1cd711ee991d9f9a5598bcad02905c7295"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/cjs675/jobctl/releases/download/v0.4.0/jobctl-v0.4.0-linux-arm64.tar.gz"
-      sha256 "f50cd966fb387dea7931f5cf764581be6a6d99310f3d0bcdd8e3239c58115648"
+      url "https://github.com/cjs675/jobctl/releases/download/v0.5.0/jobctl-v0.5.0-linux-arm64.tar.gz"
+      sha256 "57a6566a8ba4085253d461efd84666fdedee327dc76ca0c2341494e5393320a4"
     end
 
     on_intel do
-      url "https://github.com/cjs675/jobctl/releases/download/v0.4.0/jobctl-v0.4.0-linux-x86_64.tar.gz"
-      sha256 "b90700bc22bf07248df07e274c0092e4041e1be957a13948627857d42c2395b1"
+      url "https://github.com/cjs675/jobctl/releases/download/v0.5.0/jobctl-v0.5.0-linux-x86_64.tar.gz"
+      sha256 "4fa406c8ca76d0b096f34eb1b51f072c63d150706e0db9ed2c1b388636efd1f3"
     end
   end
 
