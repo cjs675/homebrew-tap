@@ -24,7 +24,7 @@ See the [installation guide](https://docs.jobctl.systems/install) for platform d
 
 ## Update the formula
 
-Download the four archives and their checksum file into a fresh directory. Run the update script from the root of this tap. It verifies each archive before editing the formula.
+Download all release assets into a fresh directory. Run the update script from the root of this tap. It checks every archive and Linux package against `SHA256SUMS` before updating the four Homebrew downloads.
 
 ```sh
 release="$(mktemp -d)"
